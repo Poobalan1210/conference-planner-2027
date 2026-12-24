@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Conference planner 2027</title>
+<meta name="claude:search" content="A step-by-step planner for speaking at 2027 AWS, cloud, AI, security and developer conferences. Shows which calls for papers to apply to now, which to watch next, regular yearly events, organiser contacts, visas and travel support, plus a personal plan. White page with black type and yellow highlights. Also called a CFP tracker or speaker calendar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#f3f5f6);--mute:light-dark(#53606b,#a9b4bd);--line:light-dark(#d9dee2,#323b43);--soft:light-dark(#f3f5f6,#1b2127);--y:#ffd84a;--bar:light-dark(#101418,#dfe5e9);--bad:light-dark(#b3261e,#ff9d94);--good:light-dark(#0b6b43,#7fdcae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+main,header{max-width:1240px;margin:auto;padding:0 max(4vw,16px)}
+header{padding-top:28px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:24px;line-height:1.2;margin:32px 0 10px}h3{font-size:16px;margin:18px 0 4px}
+p{margin:0 0 10px;max-width:70ch}.mute,small{color:var(--mute)}small{font-size:14px}
+a{color:inherit;text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 14px}
+button{cursor:pointer}button:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+[aria-pressed=true],[aria-current=page]{background:var(--y);color:#101418;border-color:var(--y);font-weight:700}
+.months{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;align-items:end;margin:22px 0 8px}
+.months button{display:flex;flex-direction:column;justify-content:flex-end;height:190px;padding:0;border:0;background:none;border-radius:4px;font-size:14px;text-align:center}
+.months i{display:block;background:var(--bar);border-radius:3px 3px 0 0;min-height:2px}.months button:hover i{opacity:.7}
+.months [aria-pressed=true]{background:none;color:var(--ink)}.months [aria-pressed=true] i{background:var(--y);opacity:1}
+.months b{font-weight:500}
+.ev{border-top:1px solid var(--line)}
+.ev summary::-webkit-details-marker{display:none}.ev summary:hover strong{text-decoration:underline}
+.ev summary span{font-size:15px}.ev summary small{display:block}.ev strong{font-size:17px;line-height:1.3;display:block}
+.tag{background:var(--y);color:#101418;padding:1px 7px;border-radius:4px;font-weight:700}.bad{color:var(--bad)}.good{color:var(--good);font-weight:700}
+.body{background:var(--soft);border-radius:10px;padding:6px 20px 20px;margin-bottom:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.act a{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--bg);text-decoration:none;min-height:44px}.act a:hover{border-color:var(--ink)}
+ul{padding-left:18px;margin:6px 0;overflow-wrap:anywhere}li{margin:5px 0}
+.talk{border-top:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1.6fr) minmax(0,1.6fr);gap:16px}
+.visa{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,3fr);gap:20px}
+footer{border-top:2px solid var(--ink);margin-top:40px;padding:16px 0 48px}
+[hidden]{display:none!important}
+.chips,.ref{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:18px 0 0}
+.steps button{text-align:left;padding:12px 16px;line-height:1.3}.steps b{display:block;font-size:18px}.steps small{display:block}.steps [aria-current=page] small{color:#101418}
+.ref button{border:0;padding-inline:0;margin-right:16px;background:none;text-decoration:underline;text-underline-offset:3px}.ref [aria-current=page]{background:none;color:var(--ink);text-decoration-color:var(--y);text-decoration-thickness:4px}
+form{display:grid;grid-template-columns:2fr 1.3fr 1.3fr 1.3fr;gap:8px}form label{font-size:14px;color:var(--mute)}form input,form select{display:block;width:100%;margin-top:2px;font-size:16px;color:var(--ink)}
+.focus{border-block:1px solid var(--line);padding:12px 0;margin:10px 0 0}.focus .chips{margin:0 0 10px}
+.view>h2{margin-top:26px;font-size:28px}.grp h3{font-size:19px;margin:28px 0 8px}.grp h3 small{font-weight:500}
+.ev summary{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,2.6fr) minmax(0,2fr);gap:20px;padding:14px 0;cursor:pointer;list-style:none;align-items:start}
+.do b{font-size:16px;line-height:1.3;display:block}
+.body h3{margin-top:0}.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px;padding-top:16px}.how>div{border-top:2px solid var(--line);padding-top:10px}
+.nextstep{padding:14px 0 0;font-size:18px;max-width:none}.track{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:16px 0 0}.track label{font-size:14px;color:var(--mute)}.track input,.track select{display:block;font-size:16px;color:var(--ink);margin-top:2px}.track label:nth-child(2){flex:1 1 260px}.track input{width:100%}
+.body details{margin-top:18px}.body details summary{display:block;padding:10px 0;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){form{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps button:first-child{grid-column:1/-1}.how{grid-template-columns:minmax(0,1fr)}.ev summary{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:4px 14px}.ev .do{grid-column:2}}
+@media(max-width:560px){.months{gap:3px}.months button{height:130px;font-size:13px}.months b{font-size:13px}.ev summary{grid-template-columns:minmax(0,1fr)}.ev .do{grid-column:1}.talk,.visa{grid-template-columns:minmax(0,1fr)!important;gap:4px}.body{padding-inline:14px}#tf{grid-template-columns:minmax(0,1fr)!important}.steps button{padding:10px 12px}}
+.home #topics,.home #f label:not(:first-child){display:none}.home form{grid-template-columns:minmax(0,1fr);max-width:640px}
+</style></head><body>
+<header><h1>Conference planner 2027</h1><p id="lead"></p><p><small id="fresh"></small></p>
+<nav class="steps" aria-label="Steps"><button id="v-start" data-v="start"></button><button id="v-apply" data-v="apply"></button><button id="v-watch" data-v="watch"></button><button id="v-all" data-v="all"></button><button id="v-plan" data-v="plan"></button></nav>
+<nav class="ref" aria-label="Reference"><button id="v-talks" data-v="talks">Talks that got accepted</button><button id="v-visas" data-v="visas">Visa guide</button></nav></header>
+<main>
+<div class="focus" id="focus"><div class="chips" id="topics" role="group" aria-label="Topics"></div>
+<form id="f"><label>Search<input id="q" type="search" placeholder="Name, city or country"></label>
+<label>Where<select id="w"><option value="">Anywhere</option><option value="india">In India</option><option value="easy">Abroad, no visa or e-visa</option><option value="online">Online</option></select></label>
+<label>Country<select id="k"></select></label>
+<label>Speaker travel<select id="ts"><option value="">Any</option><option value="paid">Some or all covered</option><option value="aid">Financial aid open or coming</option><option value="unknown">Not stated</option></select></label></form></div>
+<section class="view" id="start"><h2 id="sh"></h2><p id="sp"></p><div id="g-start"></div></section>
+<section class="view" id="apply" hidden><h2>Apply now</h2><p>These calls are open today. Start at the top, because those close first.</p><div id="g-apply"></div></section>
+<section class="view" id="watch" hidden><h2>Watch next</h2><p>These calls are not open yet, or no date is published. Months marked “likely” are worked out from last year’s call, so start checking a few weeks before.</p><div id="g-watch"></div></section>
+<section class="view" id="all" hidden><h2>All conferences by month</h2><div class="chips" id="stat" role="group" aria-label="Date status"></div><div class="months" id="months" role="group" aria-label="Filter by month"></div><small>Pick a month to see only that month. Regular events without a 2027 date sit in the month they usually run.</small><div id="g-all"></div></section>
+<section class="view" id="plan" hidden><h2>My plan</h2><p>Open any conference and set its stage to add it here. Your plan is stored in this browser only, so copy it somewhere safe now and then.</p><div id="g-plan"></div><p style="margin-top:16px"><button type="button" id="copy">Copy my plan as text</button> <span id="copied" role="status"></span></p></section>
+<section id="talks" hidden><h2>What got accepted</h2><p>Real session titles and speakers from the 2025 to 2027 programmes that events publish. Use them to judge topics and title style.</p>
+<form id="tf" style="grid-template-columns:2fr 1.5fr 1fr"><label>Search talks<input id="tq" type="search" placeholder="AgentCore, Lambda, EKS, a speaker"></label><label>Event<select id="tk"></select></label><label>Year<select id="ty"><option value="">All</option><option>2027</option><option>2026</option><option>2025</option></select></label></form>
+<div class="chips" id="tchips" role="group" aria-label="Common topics"></div><p aria-live="polite"><b id="tcount"></b></p><div id="tlist"></div><p style="margin-top:16px"><button id="tmore" type="button">Show more</button></p></section>
+<section id="visas" hidden><h2>Visas for an Indian passport</h2><p>Speaking counts as a business visit in most countries, even when unpaid, so a tourist e-visa may not be enough. Ask the organiser for an invitation letter as soon as you are accepted. Rules change, so confirm on the official site before you book.</p><div id="vlist"></div></section>
+<footer><p><small>Sources compared: organiser, AWS and Linux Foundation event pages, Sessionize and pretalx call pages, <a href="https://developers.events">developers.events</a>, <a href="https://github.com/tech-conferences/conference-data">tech-conferences</a>, <a href="https://dev.events">dev.events</a>, <a href="https://pythondeadlin.es">Python Deadlines</a>, <a href="https://bsides.org/events">BSides</a>, <a href="https://devopsdays.org/events/">DevOpsDays</a>, <a href="https://testingconferences.org">Testing Conferences</a>, <a href="https://www.cfptime.org">CFP Time</a> and the AWS 2027 sponsorship prospectus. Visa status is based on <a href="https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens">Wikipedia’s table for Indian citizens</a> plus recent reports.</small></p>
+<p><small>“Regular” means the event ran recently but no 2027 announcement was found. Its month and call date are estimates. “Not stated” means no travel policy was found. Financial aid is money you apply for separately, often with its own deadline. Left out on purpose: finance, crypto, marketing and product sales events, vendor training courses, academic events outside software, and cancelled editions such as GIDS Bengaluru and Tropical on Rails. No list can be complete, because some calls are announced only on social media or in chat groups.</small></p></footer>
+</main>
+<script src="data.js"></script><script src="sessions.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const href=u=>/^https?:\/\//.test(u)?esc(u):'';
+const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const n0=new Date(),now=[n0.getFullYear(),String(n0.getMonth()+1).padStart(2,'0'),String(n0.getDate()).padStart(2,'0')].join('-');
+const day=s=>{const[a,b,c]=s.split('-').map(Number);return Date.UTC(a,b-1,c)/864e5};
+const fmt=(s,y=1)=>{const[a,b,c]=s.split('-');return +c+' '+M[b-1]+(y?' '+a:'')};
+const range=e=>!e.s?(+e.m?(e.nt.startsWith('The organiser has named')?'':'Usually ')+ML[e.m-1]:'Date to come'):e.s===e.e?fmt(e.s):e.s.slice(0,7)===e.e.slice(0,7)?+e.s.slice(8)+'–'+fmt(e.e):fmt(e.s,0)+' – '+fmt(e.e);
+const days=e=>day(e.e)-day(e.s)+1,mon=e=>e.s?+e.s.slice(5,7)-1:+e.m?e.m-1:12,cls=e=>VISAS[e.k][0];
+const len=e=>e.s?days(e)+(days(e)>1?' days':' day'):'Regular, 2027 not announced';
+const TS={full:'Travel and stay covered',partial:'Partly covered or limited',none:'Not covered',unknown:'Not stated',online:'Online, no travel'};
+// financial aid you apply for separately from the talk; empty once it has closed
+const aid=e=>{const f=e.fa;if(!f||e.nx?.k==='over'||f.x&&f.x<now)return'';
+ if(f.o&&f.o>now)return'opens '+fmt(f.o);if(f.w)return'to be announced';
+ return f.x?'apply by '+fmt(f.x):'open, no deadline published'};
+const place=e=>e.k==='Online'?'Online':(e.c?e.c+', ':'')+e.k;
+// the one thing to do next for an event: k = kind, h = action, d = reason, at = date used for grouping
+const next=e=>{
+ if(e.e&&e.e<now)return{k:'over',h:'This event is over',d:''};
+ if(e.cu==='invite')return{k:'invite',h:'Speakers are invited',d:e.t==='AWS'?'Reach AWS through your user group leader':'No public call'};
+ if(e.x&&e.x<now)return{k:'closed',h:'Call closed',d:(e.cx?'':'Closed '+fmt(e.x)+'. ')+'Attend, or plan for 2028'};
+ if(e.o&&e.o>now)return{k:'soon',at:e.o,h:'Call opens '+fmt(e.o),d:e.x?'Closes '+fmt(e.x):'Closing date not published'};
+ if(e.x){const l=day(e.x)-day(now);return{k:'open',at:e.x,l,h:'Submit by '+fmt(e.x),d:(l?l+(l>1?' days left':' day left'):'Last day today')+(e.v?'':', confirm the date')}}
+ if(e.op)return{k:'open',l:999,h:'Submit now',d:'Open, no deadline published'};
+ const p=e.pv.find(p=>p[3]);
+ if(e.w&&e.w>=now)return{k:'watch',at:e.w,h:'Call likely closes around '+fmt(e.w),d:'Last one closed '+fmt(p[3])};
+ if(e.w&&day(now)-day(e.w)>45)return{k:'closed',h:'Call has likely closed',d:'Last one closed '+fmt(p[3])+'. Attend, or plan for 2028'};
+ if(e.w)return{k:'check',h:'Check the site now',d:'Last call closed '+fmt(p[3])+', so this one may be open or over'};
+ return{k:'ask',h:'Ask the organiser',d:'No call dates found'}};
+EVENTS.forEach(e=>e.nx=next(e));
+const ST=['Interested','Applied','Accepted','Not accepted'];
+let plan={};try{plan=JSON.parse(localStorage.getItem('cp27plan')||'{}')||{};for(const i of JSON.parse(localStorage.getItem('cp27')||'[]'))plan[i]??={s:'Interested',n:''}}catch{}
+const keep=()=>{try{localStorage.setItem('cp27plan',JSON.stringify(plan));localStorage.removeItem('cp27')}catch{}};
+const TT=['AWS','Cloud & DevOps','AI & data','Security','Developer','Other tech'];
+let topics=new Set,month=-1,stat='',view='start',tlim=60;const full=new Set;
+try{topics=new Set(JSON.parse(localStorage.getItem('cp27topics')||'[]'))}catch{}
+$('topics').innerHTML='<button type="button" id="t-all" data-t="">All topics</button>'+TT.map((x,i)=>`<button type="button" id="t-${i}" data-t="${esc(x)}">${esc(x)}</button>`).join('');
+$('stat').innerHTML=[['','All'],['c','2027 date confirmed'],['r','Regular, not announced yet']].map(s=>`<button type="button" id="s-${s[0]||'a'}" data-s="${s[0]}">${s[1]}</button>`).join('');
+$('k').innerHTML='<option value="">All</option>'+[...new Set(EVENTS.map(e=>e.k))].sort().map(x=>`<option>${esc(x)}</option>`).join('');
+const AL={bangalore:'bengaluru',bombay:'mumbai',madras:'chennai',calcutta:'kolkata',mangalore:'mangaluru',mysore:'mysuru',cochin:'kochi',kerala:'kochi trivandrum',uae:'united arab emirates',usa:'united states',us:'united states',uk:'united kingdom'};
+const pl=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+EVENTS.forEach(e=>{let t=pl(e.n+' '+e.c+' '+e.k+' '+e.t);for(const[a,b]of Object.entries(AL))if(b.split(' ').some(x=>b.startsWith('united')?t.includes(b):t.split(' ').includes(x)))t+=' '+a+(b.startsWith('united')||b.includes(' ')?'':' '+b);if(/\bbangalore\b/.test(t))t+=' bengaluru';e.fx=' '+t});
+const hit=(e,q)=>pl(q).split(' ').every(w=>e.fx.includes(' '+w));
+const base=()=>{const home=view==='start';const q=$('q').value.trim();if(home)return EVENTS.filter(e=>!q||hit(e,q));const w=$('w').value,k=$('k').value,ts=$('ts').value;
+ return EVENTS.filter(e=>(!topics.size||topics.has(e.t))&&(!q||hit(e,q))&&(!k||e.k===k)&&(!w||w==='india'&&e.k==='India'||w==='online'&&e.k==='Online'||w==='easy'&&cls(e)!=='visa'&&e.k!=='Online'&&e.k!=='India')&&(!ts||(ts==='aid'?!!aid(e):ts==='paid'?e.ts==='full'||e.ts==='partial':e.ts==='unknown')))};
+const act=e=>{const s=plan[e.id]?.s;return s==='Applied'?{h:'Wait for the reply',d:e.ct.e.length||e.ct.p?'Contact the organiser if you hear nothing':'Check the event site for updates'}:s==='Accepted'?{h:cls(e)==='visa'?'Ask for the invitation letter':'Confirm travel and talk details',d:cls(e)==='visa'?'Then apply for the visa':e.k==='Online'?'Check the tech setup with the organiser':'Check travel support with the organiser'}:s==='Not accepted'?{h:'Try the next edition',d:'Reuse the talk for another open call'}:e.nx};
+const doing=e=>{const a=act(e);return`<b>${a.k==='open'?`<span class="tag">${a.h}</span>`:a.h}</b><small>${esc(a.d)}</small>`};
+const row=e=>`<details class="ev" id="e-${e.id}" data-i="${e.id}"><summary><span class="do">${doing(e)}</span><span><strong>${esc(e.n)}</strong><small>${esc(e.t)}<span class="stg">${plan[e.id]?', '+plan[e.id].s.toLowerCase():''}</span></small>${aid(e)?`<small><b>Financial aid:</b> ${aid(e)}</small>`:''}</span><span><b>${range(e)}</b><small>${esc(place(e))}. ${len(e)}</small></span></summary><div class="body"></div></details>`;
+const talks=(k,n)=>Object.entries(TALKS[k]).sort((a,b)=>b[0]-a[0]).map(([y,d])=>`<h3>${esc(SERIES[k])}, ${y}</h3><ul>${d.items.slice(0,n).map(t=>`<li>${esc(t[0])}${t[1]?` <small>${esc(t[1])}</small>`:''}</li>`).join('')}</ul><small><a href="${href(d.url)}">Source programme</a></small>`).join('');
+const mail=e=>{const q=[];if(['ask','check','watch'].includes(e.nx.k))q.push(e.s?'When does the 2027 call for speakers open and close?':'Are you planning a 2027 edition, and when will the call for speakers open?');if(e.ts==='unknown')q.push('Do you cover travel or accommodation for speakers coming from India?');if(cls(e)==='visa')q.push('Can you give accepted speakers an invitation letter for a visa application?');if(!q.length)q.push('Is there anything I should know before I submit a talk?');
+ return`mailto:${encodeURIComponent(e.ct.e[0]).replace('%40','@')}?subject=${encodeURIComponent('Speaking at '+e.n)}&body=${encodeURIComponent('Hello,\n\nI would like to speak at '+e.n+'. I have '+(q.length>1?'a few questions':'one question')+':\n\n'+q.map(x=>'- '+x).join('\n')+'\n\nThank you.')}`};
+const contact=e=>{const c=e.ct,o=[];if(c.e.length)o.push(...c.e.map(m=>`<b>${esc(m)}</b>`));if(href(c.p))o.push(`<a href="${href(c.p)}">Contact page</a>`);
+ if(c.s.length)o.push(c.s.map(s=>`<a href="${href(s[1])}">${esc(s[0])}</a>`).join(', '));
+ if(!o.length)o.push('No contact was found on the event page.'+(/meetup\.com|gdg\.community|cncf\.io/.test(e.u)?' The group’s page lists its organisers.':' Try the event site.'));
+ return o.join('<br>')+(c.n?`<br><small>${esc(c.n)}</small>`:'')};
+const line=e=>{const a=act(e);return`<b>Next step: ${a.h}.</b> ${esc(a.d)}${a.d?'.':''}`};
+const body=e=>{const v=VISAS[e.k],n=e.nx,cu=href(e.cu),p=plan[e.id];
+ const cd=n.k==='open'&&e.x?['CFP closes: ',e.x]:n.k==='soon'?['CFP opens: ',e.o]:n.k==='watch'?['Check CFP: ',new Date(Math.max(day(e.w)-42,day(now)+1)*864e5).toISOString().slice(0,10)]:0;
+ const cal=cd?`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(cd[0]+e.n)}&dates=${cd[1].replace(/-/g,'')}/${new Date((day(cd[1])+1)*864e5).toISOString().slice(0,10).replace(/-/g,'')}`:'';
+ const f=e.fa,fo=aid(e),fd=f&&fo&&(f.o>now?f.o:f.x),gc=(t,d)=>`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(t+e.n)}&dates=${d.replace(/-/g,'')}/${new Date((day(d)+1)*864e5).toISOString().slice(0,10).replace(/-/g,'')}`;
+ return`<p class="nextstep">${line(e)}${fo?`<br><b>Financial aid:</b> ${fo}. This is a separate application.`:''}</p>
+ <div class="act">${cu&&['open','soon','ask'].includes(n.k)?`<a href="${cu}">Open the call for papers</a>`:''}${href(e.u)?`<a href="${href(e.u)}">${e.s?'Event site':'Latest event site'}</a>`:''}${e.ct.e.length?`<a href="${esc(mail(e))}">Email the organiser</a>`:''}${cal?`<a href="${esc(cal)}">Add reminder to Google Calendar</a>`:''}</div>
+ <div class="track"><label>My stage<select data-stage="${e.id}"><option value="">Not in my plan</option>${ST.map(s=>`<option${p&&p.s===s?' selected':''}>${s}</option>`).join('')}</select></label><label>My note<input data-note="${e.id}" value="${esc(p?p.n:'')}" placeholder="Talk idea, who I wrote to"></label></div>
+ <div class="how"><div><h3>1. When</h3><p><b>${range(e)}</b><br>${len(e)}${e.nt?'<br>'+esc(e.nt):''}</p></div>
+ <div><h3>2. Call for papers</h3><p>${e.o?'Opens or opened '+fmt(e.o)+'<br>':''}${e.cx?'Closed, date not published<br>':e.x?(e.x<now?'Closed ':'Closes ')+fmt(e.x)+'<br>':''}${!e.o&&!e.x?esc(e.nx.h)+'<br>':''}${!e.o&&e.x&&!e.cx?'<small>Opening date not published</small><br>':''}${e.x||e.op?`<small>${e.v?'Read on the organiser’s own page, '+fmt(CHECKED):'From a community list. Confirm it on the call page'}</small>`:e.nx.k!=='invite'&&e.s?'<small>No deadline found on the organiser’s pages, '+fmt(CHECKED)+'</small>':''}</p>${e.pv.length?'<b>Earlier editions</b><ul>'+e.pv.map(p=>`<li>${fmt(p[0])}, ${esc(p[1])}<br><small>${p[2]||p[3]?`Call ${p[2]?'opened '+fmt(p[2])+(p[3]?', ':''):''}${p[3]?'closed '+fmt(p[3]):''}`:'Call dates not found'}</small></li>`).join('')+'</ul>':'<small>No 2025 or 2026 edition found.</small>'}</div>
+ <div><h3>3. Who to contact</h3><p style="overflow-wrap:anywhere">${contact(e)}</p></div>
+ <div><h3>4. Visa, Indian passport</h3><p><b>${esc(v[1])}</b><br>${esc(v[2])}${href(v[3])?` <a href="${href(v[3])}">Official site</a>`:''}</p></div>
+ <div><h3>5. Travel money</h3><p><b>${fo&&e.ts==='unknown'?'Speaker travel policy not stated, but '+(f.w?'aid is planned':'you can apply for aid'):TS[e.ts]}</b>${e.tt?'<br>'+esc(e.tt):e.ts==='unknown'&&!fo?'<br>Ask before you book anything.':''}</p>${f?`<p><b>Financial aid: ${fo||'closed'+(f.x?' '+fmt(f.x):'')}</b><br>${esc(f.m)}<br><a href="${href(f.u)}">Financial aid page</a>${fd?`<br><a href="${esc(gc(f.o>now?'Financial aid opens: ':'Financial aid closes: ',fd))}">Add aid reminder to Google Calendar</a>`:''}</p>`:''}</div>
+ <div><h3>6. Where this came from</h3><p>${esc(/developers\.events|tech-conferences/.test(e.src)?e.src.replace(' dataset','')+' listing. Confirm the date on the event site.':e.src)}</p></div></div>
+ <details><summary>${e.ss?'Talks accepted before':'Talks accepted at similar events'}</summary>${e.ss?talks(e.ss,8)+`<p><button type="button" data-talks="${e.ss}">See all of these talks</button></p>`:e.rs.slice(0,2).map(k=>talks(k,4)).join('')}</details>`};
+const by=f=>(a,b)=>{const x=f(a),y=f(b);return x<y?-1:x>y?1:a.n<b.n?-1:1};
+const grp=(id,t,sub,l,cap=8)=>{if(!l.length)return'';const o=full.has(id);return`<div class="grp"><h3>${esc(t)} <small class="mute">${l.length}${sub?'. '+esc(sub):''}</small></h3>${(o?l:l.slice(0,cap)).map(row).join('')}${!o&&l.length>cap?`<p style="margin-top:12px"><button type="button" data-full="${id}">Show all ${l.length}</button></p>`:''}</div>`};
+const miss=()=>`<p style="margin-top:20px"><b>No event matches “${esc(q())}”.</b> Try just the city or one word of the name. If it still does not show, the planner does not have it yet.</p>`;
+const when=e=>e.s||(+e.m?'2027-'+e.m+'-99':'2028');
+const mine=e=>(e.t==='AWS')*4+(e.k==='India')*3+(e.ts==='full'||e.ts==='partial')*2+(aid(e)?1:0);
+// home: a short list, best fit first, no event shown twice in the first three groups
+const home=b=>{const s=q();$('sh').textContent=s?'Search results':'Start here';$('sp').textContent=s?'Searching every event, whatever step it is in.':'A short list for you: AWS first, then India, then events that help with travel. Everything else is one step away.';
+ if(s)return b.length?grp('q1','Calls open now','',b.filter(e=>e.nx.k==='open').sort(by(e=>e.x||'9')),20)+grp('q2','Still to come','',b.filter(isW).sort(by(when)),20)+grp('q3','No open call','Closed, by invitation or over',b.filter(e=>e.nx.k!=='open'&&!isW(e)).sort(by(when)),20):miss();
+ const seen=new Set,pick=(l,n)=>{l=l.filter(e=>!seen.has(e.id)).sort((a,c)=>mine(c)-mine(a)||(a.nx.at<c.nx.at?-1:1)).slice(0,n);l.forEach(e=>seen.add(e.id));return l.sort(by(e=>e.nx.at||'9'))};
+ const o=b.filter(e=>e.nx.k==='open'),sub=(id,t,p,l,v,x)=>l.length?`<div class="grp"><h3>${t} <small class="mute">${p}</small></h3>${l.map(row).join('')}${v?`<p style="margin-top:12px"><button type="button" data-v="${v}">${x}</button></p>`:''}</div>`:'';
+ const near=b.filter(e=>isW(e)&&!e.sd&&(e.t==='AWS'||e.k==='India')&&(e.nx.k==='check'||e.nx.at&&day(e.nx.at)-day(now)<=60));
+ return sub('h1','Submit in the next 2 weeks','The best fits for you',pick(o.filter(e=>e.nx.l<=14),6),'apply',`See all ${o.length} open calls`)
+ +sub('h2','AWS calls open now','More time left',pick(o.filter(e=>e.t==='AWS'),8))
+ +sub('h3','Check these soon','AWS or India, call expected within 2 months',pick(near,8),'watch','See all calls to come')
+ +grp('h4','AWS events in India','Every one, by date',b.filter(e=>e.t==='AWS'&&e.k==='India'&&!e.sd&&e.nx.k!=='over').sort(by(when)),25)
+ +grp('h5','AWS student community days in India','Run by student groups',b.filter(e=>e.sd&&e.k==='India').sort(by(when)),0)};
+const none='<p style="margin-top:20px">Nothing here matches. It may sit in another step, or be missing from the planner. <button type="button" data-clear="1">Clear filters</button></p>';
+const q=()=>$('q').value.trim(),rest=(l,b)=>q()?grp('rest','Also matching, in another step','',b.filter(e=>!l.includes(e)).sort(by(e=>e.s||'9')),20):'';
+const isW=e=>['soon','watch','check','ask'].includes(e.nx.k);
+const draw=()=>{const b=base(),op=b.filter(e=>e.nx.k==='open'),wt=b.filter(isW),pl=EVENTS.filter(e=>plan[e.id]);
+ $('v-start').innerHTML='<b>Start here</b><small>your short list</small>';
+ for(const[i,h,n,s]of[['apply','1. Apply now',op.length,'open calls'],['watch','2. Watch next',wt.length,'calls to come'],['all','3. Browse all',b.length,'conferences'],['plan','4. My plan',pl.length,'saved']])$('v-'+i).innerHTML=`<b>${h}</b><small>${n.toLocaleString('en')} ${s}</small>`;
+ $('t-all').setAttribute('aria-pressed',!topics.size);TT.forEach((x,i)=>$('t-'+i).setAttribute('aria-pressed',topics.has(x)));
+ if(view==='start')$('g-start').innerHTML=home(b);
+ if(view==='apply'){op.sort(by(e=>e.x||'9'));const r=(a,z)=>op.filter(e=>e.nx.l>=a&&e.nx.l<=z);
+  $('g-apply').innerHTML=grp('a1','Closes in the next 2 weeks','',r(0,14))+grp('a2','Closes in 2 to 6 weeks','',r(15,42))+grp('a3','More than 6 weeks left','',r(43,998))+grp('a4','Open, no deadline published','',r(999,999))||(b.length&&q()?'':none);$('g-apply').innerHTML+=rest(op,b)}
+ if(view==='watch'){const g={};wt.filter(e=>e.nx.at&&!e.sd).sort(by(e=>e.nx.at)).forEach(e=>(g[e.nx.at.slice(0,7)]??=[]).push(e));
+  $('g-watch').innerHTML=(grp('w0','Check these now','Last year’s call closed around this time',wt.filter(e=>e.nx.k==='check').sort(by(e=>e.s||'2027-'+e.m)),6)+Object.entries(g).map(([m,l])=>grp('w'+m,ML[m.slice(5)-1]+' '+m.slice(0,4),'Opening, or likely closing',l,6)).join('')+grp('w9','No call date known','Ask the organiser',wt.filter(e=>e.nx.k==='ask'&&!e.sd).sort(by(e=>e.s||'2027-'+(+e.m?e.m:'13'))),6)+grp('w10','AWS student community days','Run by student groups, 2027 likely but not certain',wt.filter(e=>e.sd).sort(by(when)),4))||(b.length&&q()?'':none);$('g-watch').innerHTML+=rest(wt,b)}
+ if(view==='all'){const l=b.filter(e=>!stat||(stat==='c')===!!e.s),cnt=Array(13).fill(0);l.forEach(e=>cnt[mon(e)]++);const mx=Math.max(1,...cnt);
+  for(const s of['','c','r'])$('s-'+(s||'a')).setAttribute('aria-pressed',stat===s);
+  $('months').innerHTML=[...M,'TBC'].map((m,i)=>`<button type="button" id="m-${i}" data-m="${i}" aria-pressed="${month===i}" aria-label="${m}, ${cnt[i]} conferences"><b>${cnt[i]}</b><i style="height:${cnt[i]/mx*72}%"></i>${m}</button>`).join('');
+  $('g-all').innerHTML=[...ML,'Month not known'].map((m,i)=>month<0||month===i?grp('m'+i,m,'',l.filter(e=>mon(e)===i).sort(by(e=>e.s||'9')),month===i?40:5):'').join('')||none}
+ if(view==='plan')$('g-plan').innerHTML=ST.map((s,i)=>grp('p'+i,s,'',pl.filter(e=>plan[e.id].s===s).sort(by(e=>e.nx.at||'9')),99)).join('')||'<p style="margin-top:20px"><b>Nothing here yet.</b> Go to Apply now, open a conference you like, and set “My stage” to Interested.</p>'};
+const age=day(now)-day(CHECKED);$('fresh').textContent=(age>0?`Last updated ${fmt(CHECKED)}, ${age} day${age>1?'s':''} ago.`:`Last updated today, ${fmt(CHECKED)}.`)+(age>7?' Calls may have opened, closed or been extended since, so confirm on the event’s own site.':'');
+$('lead').textContent=`${EVENTS.length.toLocaleString('en')} AWS, cloud, AI, security and developer events, sorted by what you need to do next. ${EVENTS.filter(e=>e.s).length.toLocaleString('en')} have 2027 dates and ${EVENTS.filter(e=>!e.s).length} are regular events still to be announced.`;
+const ALL=Object.entries(TALKS).flatMap(([k,v])=>Object.entries(v).flatMap(([y,d])=>d.items.map(t=>({k,y,u:d.url,t:t[0],s:t[1]}))));
+$('tk').innerHTML='<option value="">All</option>'+Object.entries(SERIES).map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('');
+const TC=['AWS','Agent','MCP','Lambda','Serverless','Kubernetes','Terraform','Security','Cost','Platform'];
+$('tchips').innerHTML=TC.map((x,i)=>`<button type="button" id="tc-${i}" data-w="${x}">${x}</button>`).join('');
+const awsK=/^(reinvent|comsum|acd)/;
+const drawT=()=>{const w=$('tq').value.trim().toLowerCase(),k=$('tk').value,y=$('ty').value;
+ const l=ALL.filter(t=>(!w||(t.t+' '+t.s).toLowerCase().includes(w)||w==='aws'&&awsK.test(t.k))&&(!k||t.k===k)&&(!y||t.y===y)).sort((a,b)=>awsK.test(b.k)-awsK.test(a.k)||b.y-a.y);
+ $('tcount').textContent=l.length+(l.length===1?' talk':' talks');$('tmore').hidden=l.length<=tlim;
+ $('tlist').innerHTML=l.slice(0,tlim).map(t=>`<div class="talk"><b>${esc(t.t)}</b><span>${esc(t.s)}</span><small><a href="${href(t.u)}">${esc(SERIES[t.k])}, ${t.y}</a></small></div>`).join('')||'<p>No talks match. Try a shorter word.</p>';
+ TC.forEach((x,i)=>$('tc-'+i).setAttribute('aria-pressed',x.toLowerCase()===w))};
+const cc={};EVENTS.forEach(e=>cc[e.k]=(cc[e.k]||0)+1);
+$('vlist').innerHTML=Object.entries(VISAS).filter(([k])=>cc[k]&&k!=='Online').sort((a,b)=>cc[b[0]]-cc[a[0]]).map(([k,v])=>`<div class="visa"><div><b>${esc(k)}</b><br><small>${cc[k]} ${cc[k]>1?'events':'event'}</small></div><div>${v[0]==='visa'?esc(v[1]):`<span class="tag">${esc(v[1])}</span>`}</div><div>${esc(v[2])}${href(v[3])?` <a href="${href(v[3])}">Official site</a>`:''}</div></div>`).join('');
+const show=v=>{view=v;for(const s of['start','apply','watch','all','plan','talks','visas']){$(s).hidden=s!==v;v===s?$('v-'+s).setAttribute('aria-current','page'):$('v-'+s).removeAttribute('aria-current')}$('focus').hidden=['plan','talks','visas'].includes(v);$('focus').classList.toggle('home',v==='start');draw()};
+const route=()=>{const h=location.hash.slice(1);show(['apply','watch','all','plan','talks','visas'].includes(h)?h:'start')};
+const clear=()=>{for(const i of['q','w','k','ts'])$(i).value='';topics.clear();month=-1;stat='';full.clear()};
+document.addEventListener('toggle',ev=>{const d=ev.target;if(d.open&&d.dataset?.i){const b=d.querySelector('.body');if(!b.innerHTML)b.innerHTML=body(EVENTS.find(e=>e.id===d.dataset.i))}},true);
+document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.v)location.hash=d.v;
+ if(d.t!=null){d.t?topics.has(d.t)?topics.delete(d.t):topics.add(d.t):topics.clear();try{localStorage.setItem('cp27topics',JSON.stringify([...topics]))}catch{}draw()}
+ if(d.s!=null){stat=d.s;draw()}
+ if(d.m){month=month===+d.m?-1:+d.m;draw();$('m-'+d.m).focus()}
+ if(d.full){const y=scrollY;full.add(d.full);draw();scrollTo(0,y)}
+ if(d.clear){clear();draw()}
+ if(d.talks){$('tk').value=d.talks;$('tq').value='';$('ty').value='';tlim=60;drawT();location.hash='talks';scrollTo(0,0)}
+ if(d.w){$('tq').value=$('tq').value===d.w?'':d.w;tlim=60;drawT()}
+ if(b.id==='tmore'){tlim+=60;drawT()}
+ if(b.id==='copy'){const t=ST.flatMap(s=>EVENTS.filter(e=>plan[e.id]?.s===s).map(e=>[s,e.n,range(e),place(e),e.nx.h,e.ct.e[0]||e.u,plan[e.id].n].filter(Boolean).join(' | '))).join('\n');
+  const ok=m=>$('copied').textContent=m;if(!t)ok('Nothing to copy yet.');else(navigator.clipboard?.writeText(t)??Promise.reject()).then(()=>ok('Copied.'),()=>ok('Copying is blocked in this browser.'))}});
+const setP=(i,s,n)=>{if(s)plan[i]={s,n};else delete plan[i];keep()};
+document.addEventListener('change',ev=>{const i=ev.target.dataset?.stage;if(!i)return;const d=ev.target.closest('.ev'),n=d.querySelector('[data-note]').value;setP(i,ev.target.value,n);d.querySelector('.stg').textContent=ev.target.value?', '+ev.target.value.toLowerCase():'';const e=EVENTS.find(x=>x.id===i);d.querySelector('.do').innerHTML=doing(e);d.querySelector('.nextstep').innerHTML=line(e);$('v-plan').querySelector('small').textContent=Object.keys(plan).length+' saved'});
+document.addEventListener('input',ev=>{const i=ev.target.dataset?.note;if(!i)return;const s=ev.target.closest('.ev').querySelector('[data-stage]');if(!s.value&&ev.target.value){s.value='Interested';s.dispatchEvent(new Event('change',{bubbles:true}))}else if(s.value)setP(i,s.value,ev.target.value)});
+$('f').addEventListener('input',()=>{full.clear();draw()});$('tf').addEventListener('input',()=>{tlim=60;drawT()});
+for(const f of['f','tf'])$(f).addEventListener('submit',e=>e.preventDefault());
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+const F=['q','w','k','ts','tq','tk','ty'],hot=window.claude?.hot;
+const start=d=>{if(d&&d.f){F.forEach(i=>{if(d.f[i]!=null)$(i).value=d.f[i]});month=d.month??-1;stat=d.stat||''}drawT();route()};
+hot?.snapshot?.(()=>({f:Object.fromEntries(F.map(i=>[i,$(i).value])),month,stat}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
